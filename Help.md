@@ -26,6 +26,6 @@ The font for text and numbers is different now i made it more clear for you guys
 
 If you need anymore help please private message me on discord. DO NOT TAG ME IN THE EPIC WAR HUB DISCORD Thanks.
 
-This file belongs to Xerney
+This page belongs to Xerney
 
 Mod & Assets Copyrighted to Xerney & Lasmelan
