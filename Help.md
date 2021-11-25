@@ -12,7 +12,7 @@ Harder levels require you to use some or a lot of strategy to win (Epic & Insane
 
 The Upgrade screen and arrangement screen have changed so please do not think its a bug. (Hope you like the new design)
 
-The Prologue screen Help screen and End credits screen have not been changed so you can skip them.
+The Prologue screen Help screen have not been changed so you can skip them.
 
 The Guild Upgrade is now fixed so you can get bonus gold depending on what level of guild you have.                      SPOILER: Guild level 5 is 2x the gold from each level
 
