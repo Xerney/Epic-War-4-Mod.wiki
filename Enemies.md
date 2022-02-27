@@ -5,7 +5,7 @@ Goblin
 Taurus
 Yeti
 Phantom Knight
-Tigre
+Were-Tiger
 Zombie
 **Ranged:**
 Centaur
@@ -20,7 +20,7 @@ Mermaid
 **Explode**
 Ork Bomber
 Tank
-Enginer
+Engineer
 **Multi-Type**
 Gorilla - Melee + Explode + Arrow
 
