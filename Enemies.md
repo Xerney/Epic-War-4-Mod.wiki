@@ -24,5 +24,5 @@ Engineer
 **Multi-Type**
 Gorilla - Melee + Explode + Arrow
 
-**Fast Enemies:** These units do not have any special effects/abilities but are very fast and tend to be strong against everything but not resist
+**Fast Enemies:** These units do not have any special effects/abilities but are very fast and tend to be defensively strong against everything but not resist anything
 Fast Goblin - Melee Damage, Normal Range | Stats: Health: 150 Damage: 30
