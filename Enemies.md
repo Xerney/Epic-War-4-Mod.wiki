@@ -25,4 +25,4 @@ Engineer
 Gorilla - Melee + Explode + Arrow
 
 **Fast Enemies:** These units do not have any special effects/abilities but are very fast and tend to be defensively strong against everything but not resist anything
-Fast Goblin - Melee Damage, Normal Range | Stats: Health: 150 Damage: 30
+Fast Goblin - Melee Damage, Normal Range | Stats(LV 1): Health: 150 Damage: 30 Stats(LV 2): Health: 300 Damage: 80 Stats(LV 3): Health: 500 Damage: 120
