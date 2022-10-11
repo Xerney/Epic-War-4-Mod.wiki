@@ -1,4 +1,4 @@
-**WARNING: Could Contain Spoilers**
+**WARNING: Contains Spoilers**
 
 Xerney's Mod 1.0 Released September 2021
 
