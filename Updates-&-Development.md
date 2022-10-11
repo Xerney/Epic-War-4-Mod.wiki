@@ -112,8 +112,6 @@ ToI
 
 ToH
 
-ToSH
-
 Deeds
 
 Cosmos Shards
@@ -146,23 +144,13 @@ Mermaid
 
 Zombie
 
-Ice Centaur
-
-Cloud Elf
-
-Ice Dragon
-
 Nightmare/Demon
 
 Pyramid
 
-Dragon Rider
-
 Dark Knight
 
 Giant Taurus
-
-Succubus Queen
 
 New Levels (Since 2.0):
 
