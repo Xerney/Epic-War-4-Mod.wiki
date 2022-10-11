@@ -90,7 +90,7 @@ Status's (Shocked, Frozen etc)
 
 Nightmare/Demon's Range
 
-Natural Disasters (Much longer but still excist)
+Natural Disasters (Much longer but still exist)
 
 Slight AI Adjustments
 
