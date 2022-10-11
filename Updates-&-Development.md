@@ -15,6 +15,7 @@ Timestop rework
 Smaller Pages (Help page, credits etc)
 
 Added:
+
 New Units (See bottom of update for spoilers)
 New Levels (See bottom of update for spoilers)
 2 New Maps
@@ -29,6 +30,7 @@ Lore (Opening screen and on missions)
 2 New AI's
 
 Removed:
+
 Walkthrough Button
 Inferno/Efreet Death Glitch
 Advertisements
@@ -39,6 +41,7 @@ Half of the achievements (Mainly because achievements now a big goals and each e
 Gore/Body Parts (Blood is still an option)
 
 Changes:
+
 Achievements
 Arrange Screen
 Upgrade Screens
@@ -61,7 +64,9 @@ Pause Screen (Added 1x/2x Speed Button)
 Slight changes to some attacks (Succubus, Sylph etc)
 
 **Spoilers:**
+
 Currently Vaulted:
+
 ToI
 ToH
 ToSH
@@ -81,6 +86,7 @@ Pixie
 Angel
 
 New Player Units:
+
 Mermaid
 Zombie
 Ice Centaur
@@ -94,6 +100,7 @@ Giant Taurus
 Succubus Queen
 
 New Levels (Since 2.0):
+
 Levels 18-22
 LT (Lost Tower)
 ToF (Trial of Fire)
