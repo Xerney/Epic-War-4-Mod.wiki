@@ -20,9 +20,9 @@ Smaller Pages (Help page, credits etc)
 
 **Added:**
 
-New Units (See bottom of update for spoilers)
+New Units
 
-New Levels (See bottom of update for spoilers)
+New Levels
 
 2 New Maps
 
@@ -103,72 +103,6 @@ Result Screen (Post Lore for each level & Perfect bonus is when the castle takes
 Pause Screen (Added 1x/2x Speed Button)
 
 Slight changes to some attacks (Succubus, Sylph etc)
-
-**Spoilers:**
-
-Currently Vaulted:
-
-ToI
-
-ToH
-
-Deeds
-
-Cosmos Shards
-
-Level 6
-
-Player Units:
-
-Ice Sylph
-
-Ice Centaur
-
-Ice Dragon
-
-Diablos
-
-Anubis
-
-Succubus Queen
-
-Dragon Rider
-
-Inferno
-
-Cloud Elf
-
-Pixie
-
-Angel
-
-New Player Units:
-
-Mermaid
-
-Zombie
-
-Nightmare/Demon
-
-Pyramid
-
-Dark Knight
-
-Giant Taurus
-
-New Levels (Since 2.0):
-
-Levels 18-22
-
-LT (Lost Tower)
-
-ToF (Trial of Fire)
-
-The End (Which is now Portal Fortress)
-
-Levels 1-12 (New Map)
-
-ToSH (New Map, Trial of Shadows)
 
 If you have any questions ask me on the Epic War Hub Discord https://discord.gg/GPVbe3GZGd
 ---------------------------------------------------------------------------------------------------------------------------------------------------------
