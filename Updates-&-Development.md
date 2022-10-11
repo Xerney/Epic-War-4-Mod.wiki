@@ -6,7 +6,8 @@ Xerney's Mod 2.0 Released October 2021
 
 Xerney's Mod 3.0 Development Started April 2022
 
-Xerney's Mod 3.0: Beyond The Dark Update & Development 1:
+**Xerney's Mod 3.0: Beyond The Dark Update & Development 1:**
+
 In Development:
 Expansions and Beyond The Dark
 Rebalancing Units, Prices, Spells and Missions
