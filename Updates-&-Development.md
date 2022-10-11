@@ -126,11 +126,15 @@ Ice Centaur
 
 Ice Dragon
 
+Diablos
+
 Anubis
 
 Succubus Queen
 
 Dragon Rider
+
+Inferno
 
 Cloud Elf
 
