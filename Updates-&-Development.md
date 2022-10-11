@@ -8,7 +8,7 @@ Xerney's Mod 3.0 Development Started April 2022
 
 **Xerney's Mod 3.0: Beyond The Dark Update & Development 1:**
 
-In Development:
+**In Development:**
 
 Expansions and Beyond The Dark
 
@@ -18,7 +18,7 @@ Timestop rework
 
 Smaller Pages (Help page, credits etc)
 
-Added:
+**Added:**
 
 New Units (See bottom of update for spoilers)
 
@@ -44,7 +44,7 @@ Lore (Opening screen and on missions)
 
 2 New AI's
 
-Removed:
+**Removed:**
 
 Walkthrough Button
 
@@ -62,7 +62,7 @@ Half of the achievements (Mainly because achievements are now big goals and each
 
 Gore/Body Parts (Blood is still an option)
 
-Changes:
+**Changes:**
 
 Achievements
 
