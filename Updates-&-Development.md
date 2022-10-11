@@ -37,7 +37,7 @@ Advertisements
 Kongregate Locks
 2 Modes/Difficulties (There are now only 2 modes per level)
 There is no longer Loot (You will just get the gold from the level itself)
-Half of the achievements (Mainly because achievements now a big goals and each expansion there will be new ones)
+Half of the achievements (Mainly because achievements are now big goals and each expansion there will be new ones)
 Gore/Body Parts (Blood is still an option)
 
 Changes:
