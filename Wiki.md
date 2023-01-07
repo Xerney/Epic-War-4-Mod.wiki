@@ -1,0 +1,1 @@
+This is the wiki for my Epic War 4 mod
