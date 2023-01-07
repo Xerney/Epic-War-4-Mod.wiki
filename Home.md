@@ -1,1 +1,7 @@
 Welcome to the Epic-War-4-Mod wiki!
+
+Help:
+
+Enemies: https://github.com/Xerney/Epic-War-4-Mod/wiki/Enemies
+
+
