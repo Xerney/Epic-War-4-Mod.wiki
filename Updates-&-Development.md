@@ -104,5 +104,55 @@ Pause Screen (Added 1x/2x Speed Button)
 
 Slight changes to some attacks (Succubus, Sylph etc)
 
+**Xerney's Mod 3.0: Beyond The Dark Update & Development 2:**
+
+**In Development:**
+
+Expansions and Beyond The Dark
+
+Rebalancing Units, Prices, Spells and Missions
+
+Timestop rework
+
+Smaller Pages (Help page, credits etc)
+
+**Added:**
+
+New Units
+
+New Missions
+
+New Themes
+
+Medals
+
+Currencies Screen
+
+2 New Maps
+
+**Removed:**
+
+Ads
+
+**Changes:**
+
+Achievements
+
+Arrange Screen
+
+Upgrade Screens
+
+Options (It is now the cog wheel)
+
+Credits
+
+Unit Stats
+
+Spells
+
+Prices
+
+Enemies
+
 If you have any questions ask me on the Epic War Hub Discord https://discord.gg/GPVbe3GZGd
 ---------------------------------------------------------------------------------------------------------------------------------------------------------
